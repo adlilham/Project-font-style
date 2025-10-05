@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Font Color & Font Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="window-form">
+        <h2 id="displayText">Aidil Ilham Werfete</h2>
+
+        <div class="controls-container">
+            <fieldset class="control-group">
+                <legend>Font Color</legend>
+                <div class="option">
+                    <input type="radio" id="radioRed" name="fontColor" value="red" onclick="applyStyles()">
+                    <label for="radioRed">Red</label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="radioGreen" name="fontColor" value="green" onclick="applyStyles()">
+                    <label for="radioGreen">Green</label>
+                </div>
+                 <div class="option">
+                    <input type="radio" id="radioBlue" name="fontColor" value="blue" onclick="applyStyles()">
+                    <label for="radioBlue">Blue</label>
+                </div>
+                <div class="option">
+                    <input type="radio" id="radioYellow" name="fontColor" value="yellow" onclick="applyStyles()">
+                    <label for="radioYellow">Yellow</label>
+                </div>
+            </fieldset>
+
+            <fieldset class="control-group">
+                <legend>Font Style</legend>
+                 <div class="option">
+                    <input type="checkbox" id="checkBold" onclick="applyStyles()">
+                    <label for="checkBold">Bold</label>
+                </div>
+                 <div class="option">
+                    <input type="checkbox" id="checkItalic" onclick="applyStyles()">
+                    <label for="checkItalic">Italic</label>
+                </div>
+                <div class="option">
+                    <input type="checkbox" id="checkUnderline" onclick="applyStyles()">
+                    <label for="checkUnderline">Underline</label>
+                </div>
+                <div class="option">
+                    <input type="checkbox" id="checkStrikeout" onclick="applyStyles()">
+                    <label for="checkStrikeout">Strikeout</label>
+                </div>
+            </fieldset>
+        </div>
+
+        <button id="exitButton">Exit</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
